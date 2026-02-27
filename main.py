@@ -10,6 +10,8 @@ from MultiModelChatBot import ChatBot
 from FileHandler import FileHandler
 from ChatAnalysis import ChatAnalyzer
 
+import utils.transport
+import utils.session
 # -------------------- PAGE CONFIG --------------------
 st.set_page_config(page_title="Xomni 😎", page_icon="🤖", layout="wide")
 
